@@ -11,6 +11,11 @@
 
         <form action="/add" method="POST" class="add-form">
             <input type="text" name="title" placeholder="Enter a new task" required>
+            <select name="priority">
+                <option value="High">High</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="Low">Low</option>
+            </select>
             <button type="submit">Add Task</button>
         </form>
 
@@ -19,7 +24,9 @@
         <ul class="task-list">
             {% for task in tasks %}
             <li>
-                <span>{{ loop.index }}. {{ task.title }}</span>
+                <span>{{ loop.index }}. {{ task.title }}
+                    <span class="priority priority-{{ task.priority }}">{{ task.priority }}</span>
+                </span>
                 <a href="/delete/{{ loop.index0 }}" class="delete">Delete</a>
             </li>
             {% endfor %}

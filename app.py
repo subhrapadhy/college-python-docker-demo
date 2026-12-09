@@ -14,8 +14,11 @@ def index():
 @app.route("/add", methods=["POST"])
 def add_task():
     title = request.form.get("title", "").strip()
+    priority = request.form.get("priority", "Medium")
+    if priority not in ["High", "Medium", "Low"]:
+        priority = "Medium"
     if title:
-        tasks.append({"title": title})
+        tasks.append({"title": title, "priority": priority})
     return redirect(url_for("index"))
 
 
