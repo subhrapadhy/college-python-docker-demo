@@ -19,8 +19,8 @@ Open <http://localhost:5000> or <http://localhost:5000/health>.
 
 ```powershell
 git init -b main
-git config user.name "Your Name"
-git config user.email "you@example.com"
+git config user.name "SUBHRA PADHY"
+git config user.email "subhrapadhy.dav@gmail.com"
 git status
 git add .
 git commit -m "Create Flask app and Docker setup"
@@ -32,7 +32,7 @@ git commit -m "Improve app welcome message"
 git push -u origin feature/welcome-message
 ```
 
-Open a pull request on GitHub, merge it into `main`, and update the local branch with `git pull`.
+Open a pull request on GitHub, merge it into `main`, and update the local branch with `git pull`. This project used [PR #1](https://github.com/subhrapadhy/college-python-docker-demo/pull/1).
 
 ## Build and run with Docker
 
