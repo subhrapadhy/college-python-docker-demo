@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "<h1>My College Flask App</h1><p>Hello from a Docker container!</p>"
+    return "<h1>Welcome to My College Flask App</h1><p>Hello from a Docker container!</p>"
 
 
 @app.route("/health")
